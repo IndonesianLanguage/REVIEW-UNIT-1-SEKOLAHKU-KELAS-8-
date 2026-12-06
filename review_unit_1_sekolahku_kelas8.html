@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>REVIEW UNIT 1 SEKOLAHKU - Kelas 8 Bahasa Indonesia</title>
+<style>
+:root{--blue:#174b91;--blue2:#2367b7;--pale:#edf5ff;--ink:#172033;--line:#c9d4e3;--green:#16734a}
+*{box-sizing:border-box}
+body{margin:0;background:#eef2f7;color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.45}
+.wrap{max-width:1050px;margin:24px auto;padding:0 14px}
+.sheet{background:white;border:2px solid #1c3150;border-radius:16px;padding:clamp(16px,3vw,30px);box-shadow:0 8px 28px #1a315018}
+.topline{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;font-weight:700}
+h1{color:var(--blue);text-align:center;font-size:clamp(25px,5vw,38px);line-height:1.1;margin:22px 0 4px}
+.subtitle{text-align:center;font-size:18px;font-weight:700;margin:0 0 20px}
+.banner{border:2px solid var(--blue2);background:var(--pale);padding:13px 16px;border-radius:12px;margin:16px 0}
+h2{color:var(--blue);font-size:22px;margin:0 0 8px}
+h3{font-size:17px;margin:0 0 8px}
+.instructions{padding-left:22px;margin:8px 0}
+.instructions li{margin:6px 0}
+.fieldrow{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
+label{font-weight:700;display:block;margin-bottom:5px}
+input[type=text],.answer{width:100%;border:1.5px solid #9aabc0;border-radius:8px;padding:11px 12px;font-size:16px;background:#fff;color:#172033}
+input:focus,.answer:focus{outline:3px solid #b9d8ff;border-color:var(--blue2)}
+button{border:0;border-radius:9px;background:var(--blue);color:#fff;font-size:16px;font-weight:700;padding:12px 20px;cursor:pointer}
+button:hover{background:#10396f}
+button:disabled{background:#8794a7;cursor:not-allowed}
+.startbtn{width:100%;margin-top:8px}
+.section{margin:25px 0 0;border-top:3px solid var(--blue);padding-top:18px}
+.sectionhead{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.pill{background:var(--blue);color:white;border-radius:20px;padding:4px 11px;font-size:13px;font-weight:700}
+.subinst{margin:5px 0 14px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+@media(min-width:720px){.grid.vocab{grid-template-columns:repeat(5,minmax(0,1fr))}.grid.prep{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.qcard{border:1.5px solid var(--line);border-radius:11px;padding:10px;min-width:0;break-inside:avoid}
+.qnum{font-weight:700;margin-bottom:5px}
+.illustration{width:100%;height:130px;display:block;background:#fff;border-radius:7px;margin:5px auto 8px}
+.prep .illustration{height:145px}
+.wordbank{background:#f3f7fc;border:1px solid #b7c8df;border-radius:9px;padding:11px;margin:12px 0;display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.wordbank span{background:#fff;border:1px solid #c4d1e2;border-radius:6px;padding:5px 10px;font-weight:700}
+.questionline{font-size:16px;margin:7px 0}
+.translation-list{display:grid;grid-template-columns:1fr;gap:10px}
+.translation{border:1.5px solid var(--line);border-radius:10px;padding:12px}
+.translation .english{font-weight:700;margin-bottom:8px}
+.note{font-size:13px;color:#536277}
+.hidden{display:none!important}
+.footer{text-align:center;color:#66758a;font-size:12px;margin-top:20px}
+#quiz{display:none}
+#result{display:none;text-align:center}
+.score{font-size:52px;font-weight:800;color:var(--blue);margin:12px 0}
+.resultbox{border:2px solid var(--blue);border-radius:14px;padding:20px;margin:18px auto;max-width:600px;background:#f7fbff}
+.resultrow{display:flex;justify-content:space-between;border-bottom:1px solid #d5deea;padding:8px 0;text-align:left;gap:15px}
+.resultrow:last-child{border:0}
+.warning{color:#8a3b08;background:#fff5e8;border:1px solid #f1d0a7;padding:10px;border-radius:8px;margin:14px 0}
+@media(max-width:560px){.fieldrow{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.illustration{height:115px}.prep .illustration{height:130px}.sheet{padding:14px}}
+@media print{body{background:#fff}.wrap{margin:0;max-width:none}.sheet{box-shadow:none;border:0}button{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="sheet" id="intro">
+ <div class="topline"><span>Kelas 8 Bahasa Indonesia - Compulsory Class</span><span>UNIT 1 SEKOLAHKU</span></div>
+ <h1>REVIEW UNIT 1 SEKOLAHKU</h1><p class="subtitle">Kelas 8 Bahasa Indonesia</p>
+ <div class="banner"><strong>Tujuan Pembelajaran:</strong> Siswa dapat mengenali kosakata benda di sekolah, menggunakan preposisi untuk menunjukkan posisi, menyatakan kepemilikan, menggunakan kata ganti orang, dan menerjemahkan kalimat sederhana tentang sekolah.</div>
+ <div class="fieldrow">
+  <div><label for="studentName">Nama / Name</label><input id="studentName" type="text" maxlength="80" autocomplete="name" placeholder="Tuliskan nama kamu"></div>
+  <div><label for="studentClass">Kelas / Class</label><input id="studentClass" type="text" maxlength="40" placeholder="Contoh: 8A"></div>
+ </div>
+ <h3>Petunjuk Umum / General Instructions</h3>
+ <ol class="instructions">
+  <li>Isi nama dan kelas sebelum memulai latihan. <em>Enter your name and class before starting the exercise.</em></li>
+  <li>Kerjakan semua soal dengan teliti. <em>Answer all questions carefully.</em></li>
+  <li>Bacalah setiap instruksi sebelum menjawab. <em>Read each instruction before answering.</em></li>
+  <li>Periksa kembali jawaban sebelum menekan tombol kirim. <em>Check your answers before clicking the submit button.</em></li>
+  <li>Setelah jawaban dikirim, kamu tidak dapat mengubah atau melihat kembali jawabanmu. <em>After submitting, you cannot change or review your answers.</em></li>
+  <li>Setelah nilai akhir muncul, ambil screenshot yang menunjukkan nama, kelas, dan nilai. Unggah screenshot tersebut ke Google Classroom. <em>When your final score appears, take a screenshot showing your name, class, and score. Upload it to Google Classroom.</em></li>
+ </ol>
+ <div class="warning">Penting: Setelah menekan tombol “Kirim Jawaban / Submit Answers”, semua jawaban akan dikunci dan hasil akhir akan ditampilkan.</div>
+ <button class="startbtn" onclick="startQuiz()">MULAI LATIHAN / START</button>
+ <p class="footer">45 soal • 45 poin mentah • Nilai akhir skala 100</p>
+</div>
+
+<div class="sheet" id="quiz">
+ <div class="topline"><span>Kelas 8 Bahasa Indonesia - Compulsory Class</span><span>REVIEW UNIT 1 SEKOLAHKU</span></div>
+ <h1>REVIEW UNIT 1 SEKOLAHKU</h1><p class="subtitle">Kelas 8 Bahasa Indonesia</p>
+ <p><strong>Nama:</strong> <span id="showName"></span> &nbsp; | &nbsp; <strong>Kelas:</strong> <span id="showClass"></span></p>
+ <div class="section" style="border-top:0;margin-top:10px">
+  <div class="sectionhead"><h2>I. Vocabulary (Kosakata)</h2><span class="pill">10 soal • 10 poin</span></div>
+  <p class="subinst"><strong>Instruksi:</strong> Tulislah nama benda yang sesuai dengan gambar berikut!<br><em>Write the correct name of each object based on the pictures!</em></p>
+  <div class="grid vocab" id="vocabGrid"></div>
+ </div>
+ <div class="section">
+  <div class="sectionhead"><h2>II. Prepositions (Preposisi)</h2><span class="pill">10 soal • 10 poin</span></div>
+  <p class="subinst"><strong>Instruksi:</strong> Pilih kata yang tepat untuk melengkapi kalimat sesuai gambar!<br><em>Choose the correct word to complete each sentence based on the pictures!</em></p>
+  <div class="wordbank"><strong>Pilihan kata / Word Bank:</strong><span>di atas</span><span>di bawah</span><span>di dalam</span><span>di samping</span><span>di rak</span></div>
+  <div class="grid prep" id="prepGrid"></div>
+ </div>
+ <div class="section">
+  <div class="sectionhead"><h2>III. Possession (Kepemilikan)</h2><span class="pill">5 soal • 5 poin</span></div>
+  <p class="subinst"><strong>Instruksi:</strong> Terjemahkan kalimat berikut ke dalam bahasa Indonesia!<br><em>Translate the following sentences into Indonesian!</em></p>
+  <div class="translation-list" id="possGrid"></div>
+ </div>
+ <div class="section">
+  <div class="sectionhead"><h2>IV. Personal Pronouns (Kata Ganti Orang)</h2><span class="pill">5 soal • 5 poin</span></div>
+  <p class="subinst"><strong>Instruksi:</strong> Terjemahkan kalimat berikut ke dalam bahasa Indonesia!<br><em>Translate the following sentences into Indonesian!</em></p>
+  <div class="translation-list" id="pronGrid"></div>
+ </div>
+ <div class="section">
+  <div class="sectionhead"><h2>V. Sentence Translation (Terjemahan Kalimat)</h2><span class="pill">15 soal • 15 poin</span></div>
+  <p class="subinst"><strong>Instruksi:</strong> Terjemahkan kalimat berikut ke dalam bahasa Indonesia!<br><em>Translate the following sentences into Indonesian!</em></p>
+  <div class="translation-list" id="sentenceGrid"></div>
+ </div>
+ <div class="section">
+  <div class="warning">Pastikan semua jawaban sudah diisi. Setelah dikirim, jawaban tidak dapat diubah dan tidak dapat dilihat kembali.</div>
+  <button class="startbtn" onclick="submitQuiz()">KIRIM JAWABAN / SUBMIT ANSWERS</button>
+ </div>
+</div>
+
+<div class="sheet" id="result">
+ <div class="topline"><span>Kelas 8 Bahasa Indonesia - Compulsory Class</span><span>UNIT 1 SEKOLAHKU</span></div>
+ <h1>HASIL LATIHAN</h1><p class="subtitle">REVIEW UNIT 1 SEKOLAHKU</p>
+ <div class="resultbox">
+  <div class="resultrow"><strong>Nama / Name</strong><span id="resultName"></span></div>
+  <div class="resultrow"><strong>Kelas / Class</strong><span id="resultClass"></span></div>
+  <div class="resultrow"><strong>Jawaban benar / Correct answers</strong><span id="correctCount"></span></div>
+  <div class="resultrow"><strong>Total soal / Total questions</strong><span>45</span></div>
+  <div class="score" id="finalScore">0</div><strong> NILAI AKHIR / FINAL SCORE</strong>
+ </div>
+ <p>Silakan ambil screenshot halaman ini. Pastikan nama, kelas, dan nilai terlihat, lalu unggah ke Google Classroom.</p>
+ <p><em>Please take a screenshot of this page. Make sure your name, class, and score are visible, then upload it to Google Classroom.</em></p>
+ <p class="footer">Jawaban telah dikunci. Kamu tidak dapat mengubah atau meninjau kembali jawaban.</p>
+</div>
+</div>
+<script>
+const vocab = [
+ ["Meja",`<rect x="20" y="47" width="160" height="12"/><path d="M30 59v65 M170 59v65 M55 59v52 M145 59v52" />`],
+ ["Kursi",`<rect x="68" y="20" width="58" height="48" rx="5"/><path d="M63 72h72v12H63z M70 84l-8 42 M128 84l8 42 M80 84v42 M119 84v42"/>`],
+ ["Buku",`<path d="M30 45l105 10 25 18-105-10z M30 45v68l105 16V55 M135 55l25 18v65l-25-9 M50 57l95 13 M48 80l75 10 M48 94l65 8"/>`],
+ ["Pensil",`<path d="M40 112L143 25l16 17-103 87z M40 112l-8 13 16-5 M143 25l8-8 16 17-8 8"/>`],
+ ["Pulpen",`<path d="M42 112L132 22q8-8 16 0l12 12q6 7-2 15l-91 88-29 8z M42 112l25 25 M130 25l19 20 M55 98l20 20"/>`],
+ ["Tas",`<path d="M55 45q0-30 35-30t35 30 M40 48q0-12 15-12h75q15 0 15 15v75q0 12-15 12H50q-15 0-15-15z M48 90h90v28q0 12-12 12H60q-12 0-12-12z M68 55q22-18 44 0v25H68z"/>`],
+ ["Papan tulis",`<rect x="22" y="22" width="156" height="93"/><path d="M15 120h170 M42 120v10 M158 120v10 M75 116h50"/>`],
+ ["Komputer",`<rect x="56" y="18" width="105" height="65" rx="3"/><path d="M108 83v18 M88 101h40 M40 112h95l-8 17H48z M145 111q15-9 24 2l-5 16h-18z M20 25h22v95H20z"/>`],
+ ["Laptop",`<path d="M48 25h108v70H48z M38 98h130l15 22H24z M56 34h92v52H56z M70 105h65"/>`],
+ ["Rak buku",`<rect x="32" y="15" width="136" height="120"/><path d="M32 53h136 M32 92h136 M32 132h136 M52 22v28 M65 20v30 M78 24v26 M91 18v32 M110 22v28 M124 18v32 M138 23v27 M52 60v28 M66 58v30 M80 62v26 M98 57v31 M118 61v27 M136 57v31 M50 100v28 M64 97v31 M80 101v27 M101 97v31 M122 100v28 M140 98v30"/>`]
+];
+function svg(inner){return `<svg class="illustration" viewBox="0 0 200 150" role="img" aria-label="Ilustrasi benda sekolah" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#171717" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">${inner}</g></svg>`}
+function addVocab(){
+ const g=document.getElementById('vocabGrid');
+ vocab.forEach((v,i)=>g.insertAdjacentHTML('beforeend',`<div class="qcard"><div class="qnum">${i+1}.</div>${svg(v[1])}<input class="answer" type="text" aria-label="Jawaban kosakata nomor ${i+1}" data-group="vocab" data-index="${i}" placeholder="Nama benda..."></div>`));
+}
+const prep = [
+ ["Buku itu ____ meja.","di atas",`<path d="M20 94h160v12H20z M35 106v30 M165 106v30"/><path d="M70 65l52 4 18 15-53-4z M70 65v22l53 5V69"/>`],
+ ["Tas itu ____ meja.","di bawah",`<path d="M20 45h160v12H20z M35 57v78 M165 57v78"/><path d="M73 85q0-18 25-18t25 18v42H73z M83 82q15-12 30 0"/>`],
+ ["Pensil itu ____ kotak pensil.","di dalam",`<rect x="30" y="65" width="140" height="55" rx="14"/><path d="M48 65q8-20 35-12h44q25 0 25 12"/><path d="M67 88l70-16 5 10-70 17z"/>`],
+ ["Kursi itu ____ meja.","di samping",`<path d="M25 55h95v10H25z M35 65v68 M110 65v68"/><rect x="137" y="48" width="38" height="35" rx="4"/><path d="M132 86h48v9h-48z M140 95l-6 38 M173 95l6 38"/>`],
+ ["Buku itu ____ rak.","di rak",`<rect x="24" y="20" width="152" height="112"/><path d="M24 58h152 M24 96h152 M45 25v29 M57 23v31 M70 28v26 M85 22v32 M101 26v28 M117 23v31 M133 27v27 M146 22v32"/>`],
+ ["Laptop itu ____ meja.","di atas",`<path d="M15 96h170v10H15z M30 106v30 M170 106v30"/><path d="M62 35h78v50H62z M48 88h106l12 10H36z"/>`],
+ ["Pulpen itu ____ buku.","di atas",`<path d="M35 75l90 5 25 17-90-5z M35 75v50l90 8V80 M125 80l25 17v46l-25-10"/><path d="M80 66l58-38 9 12-58 38z"/>`],
+ ["Tas itu ____ kursi.","di samping",`<rect x="112" y="24" width="52" height="43" rx="4"/><path d="M105 72h65v10h-65z M115 82l-7 52 M160 82l8 52"/><path d="M28 65q0-22 25-22t25 22v65H28z M40 48q13-10 26 0 M34 95h38v23H34z"/>`],
+ ["Buku itu ____ meja.","di bawah",`<path d="M30 32h140v10H30z M42 42v90 M158 42v90"/><path d="M68 78l60 5 18 12-60-5z M68 78v22l60 7V83"/>`],
+ ["Komputer itu ____ meja.","di atas",`<path d="M15 100h170v10H15z M30 110v28 M170 110v28"/><rect x="66" y="25" width="75" height="57"/><path d="M103 82v12 M87 95h32"/>`]
+];
+function addPrep(){
+ const g=document.getElementById('prepGrid');
+ prep.forEach((p,i)=>{
+  const opts=["di atas","di bawah","di dalam","di samping","di rak"].map(x=>`<option value="${x}">${x}</option>`).join('');
+  g.insertAdjacentHTML('beforeend',`<div class="qcard"><div class="qnum">${i+1}.</div>${svg(p[2])}<div class="questionline">${p[0]}</div><select class="answer" data-group="prep" data-index="${i}" aria-label="Jawaban preposisi nomor ${i+1}"><option value="">Pilih jawaban...</option>${opts}</select></div>`);
+ });
+}
+const possessions=[
+ ["This is my book.",["Ini buku saya.","Ini adalah buku saya."]],
+ ["That is your pencil.",["Itu pensil kamu.","Itu adalah pensil kamu."]],
+ ["This is Ali's bag.",["Ini tas Ali.","Ini adalah tas Ali."]],
+ ["That is my laptop.",["Itu laptop saya.","Itu adalah laptop saya."]],
+ ["This is your chair.",["Ini kursi kamu.","Ini adalah kursi kamu."]]
+];
+const pronouns=[
+ ["I go to school every day.",["Saya pergi ke sekolah setiap hari.","Setiap hari saya pergi ke sekolah."]],
+ ["You are a good student.",["Kamu siswa yang baik.","Kamu adalah siswa yang baik."]],
+ ["She is my teacher.",["Dia guru saya.","Dia adalah guru saya.","Ia guru saya.","Ia adalah guru saya."]],
+ ["We study Indonesian together.",["Kami belajar bahasa Indonesia bersama.","Kita belajar bahasa Indonesia bersama."]],
+ ["They read books in the library.",["Mereka membaca buku di perpustakaan."]]
+];
+const sentences=[
+ ["The classroom is clean.",["Kelas itu bersih.","Ruang kelas itu bersih."]],
+ ["The table is big.",["Meja itu besar."]],
+ ["I have a new pencil.",["Saya punya pensil baru.","Saya mempunyai pensil baru."]],
+ ["My school bag is black.",["Tas sekolah saya berwarna hitam.","Tas sekolah saya hitam."]],
+ ["The books are on the table.",["Buku-buku itu ada di atas meja.","Buku itu ada di atas meja."]],
+ ["There are many books in the library.",["Ada banyak buku di perpustakaan.","Banyak buku ada di perpustakaan."]],
+ ["All students are diligent.",["Semua siswa rajin.","Semua murid rajin."]],
+ ["The classroom is empty.",["Ruang kelas itu kosong.","Kelas itu kosong."]],
+ ["My teacher is kind.",["Guru saya baik.","Guru saya baik hati."]],
+ ["The computer is new.",["Komputer itu baru."]],
+ ["We study in a big classroom.",["Kami belajar di ruang kelas yang besar.","Kita belajar di ruang kelas yang besar."]],
+ ["The chairs are clean.",["Kursi-kursi itu bersih.","Kursi itu bersih."]],
+ ["My classroom has many tables.",["Kelas saya memiliki banyak meja.","Ruang kelas saya memiliki banyak meja.","Di kelas saya ada banyak meja."]],
+ ["The school library is small.",["Perpustakaan sekolah itu kecil."]],
+ ["They are reading books in the classroom.",["Mereka sedang membaca buku di kelas.","Mereka sedang membaca buku di ruang kelas."]]
+];
+function addTranslations(id,data,group){
+ const g=document.getElementById(id);
+ data.forEach((q,i)=>g.insertAdjacentHTML('beforeend',`<div class="translation"><div class="qnum">${i+1}.</div><div class="english">${q[0]}</div><input type="text" class="answer" data-group="${group}" data-index="${i}" placeholder="Tulis terjemahan dalam bahasa Indonesia..." aria-label="Terjemahan nomor ${i+1}"></div>`));
+}
+function startQuiz(){
+ const n=document.getElementById('studentName').value.trim(), c=document.getElementById('studentClass').value.trim();
+ if(!n||!c){alert("Silakan isi nama dan kelas terlebih dahulu.");return}
+ document.getElementById('showName').textContent=n;document.getElementById('showClass').textContent=c;
+ document.getElementById('intro').style.display='none';document.getElementById('quiz').style.display='block';window.scrollTo(0,0);
+}
+function norm(s){return s.toLowerCase().trim().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[.,!?;:]/g,'').replace(/\s+/g,' ')}
+let submitted=false;
+function submitQuiz(){
+ if(submitted)return;
+ const fields=[...document.querySelectorAll('#quiz .answer')];
+ const blank=fields.filter(x=>!x.value.trim()).length;
+ if(blank && !confirm(`Masih ada ${blank} jawaban kosong. Apakah kamu yakin ingin mengirim jawaban sekarang? Setelah dikirim, jawaban tidak dapat diubah.`))return;
+ let correct=0;
+ fields.forEach(el=>{
+  const i=Number(el.dataset.index), group=el.dataset.group;let ok=false;
+  if(group==='vocab') ok=norm(el.value)===norm(vocab[i][0]);
+  if(group==='prep') ok=norm(el.value)===norm(prep[i][1]);
+  if(group==='poss'||group==='pron'||group==='sentence'){
+   const data=group==='poss'?possessions:group==='pron'?pronouns:sentences;
+   ok=data[i][1].some(a=>norm(a)===norm(el.value));
+  }
+  if(ok)correct++;
+  el.disabled=true;
+ });
+ submitted=true;
+ document.querySelectorAll('#quiz button').forEach(b=>b.disabled=true);
+ const score=Math.round(correct/45*100);
+ document.getElementById('resultName').textContent=document.getElementById('showName').textContent;
+ document.getElementById('resultClass').textContent=document.getElementById('showClass').textContent;
+ document.getElementById('correctCount').textContent=correct+" / 45";
+ document.getElementById('finalScore').textContent=score;
+ document.getElementById('quiz').style.display='none';document.getElementById('result').style.display='block';window.scrollTo(0,0);
+}
+addVocab();addPrep();addTranslations('possGrid',possessions,'poss');addTranslations('pronGrid',pronouns,'pron');addTranslations('sentenceGrid',sentences,'sentence');
+</script>
+</body>
+</html>
